@@ -1,0 +1,48 @@
+{
+  "name": "@liunuozhi/pi-vi",
+  "version": "0.1.0",
+  "description": "Minimal vi-style modal editing for Pi's TUI prompt",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "vi",
+    "vim",
+    "editor"
+  ],
+  "license": "MIT",
+  "author": "liunuozhi (https://github.com/liunuozhi)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liunuozhi/pi-vi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liunuozhi/pi-vi/issues"
+  },
+  "homepage": "https://github.com/liunuozhi/pi-vi#readme",
+  "files": [
+    "*.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": ">=0.47.0"
+  }
+}
